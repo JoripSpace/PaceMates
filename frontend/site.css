@@ -14,7 +14,8 @@ aside{background:var(--pop);color:var(--ink);font-size:14px;text-align:center;pa
 aside a{font-weight:800;text-decoration:underline}
 
 header{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:40px;height:64px;padding:0 3vw;background:var(--ink);color:#fff}
-.logo{font-size:20px;font-weight:900;letter-spacing:-.03em}
+.logo img{width:36px;height:36px;border-radius:8px}
+.logo{display:inline-flex;align-items:center;gap:8px;font-size:20px;font-weight:900;letter-spacing:-.03em}
 #links{display:flex;gap:28px;font-weight:700;font-size:15px;margin-right:auto}
 #links a:hover{color:var(--pop)}
 .cta{display:inline-flex;justify-content:center;align-items:center;gap:10px;background:var(--ink);color:#fff;padding:14px 28px;border-radius:40px;font-weight:800}
